@@ -1,14 +1,14 @@
 "use client";
 
 import React from "react";
-import TopBar from "@/components/fragments/TopBar";
+import TopBarOperator from "@/components/fragments/TopBarOperator";
 import Sidebar from "@/components/fragments/sidebar";
 
 export default function DashboardDesaPage() {
   return (
     <div className="h-screen bg-[#F8FAFC] flex flex-col overflow-hidden font-sans">
       {/* Top Bar */}
-      <TopBar />
+      <TopBarOperator />
 
       {/* Sidebar di sisi kiri, Konten di sisi kanan */}
       <div className="flex-1 flex overflow-hidden">
