@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useRef, useEffect } from "react";
-import TopBar from "@/components/fragments/TopBar";
+import AuthLayout from "@/components/layout/AuthLayout/AuthLayout";
 
 export default function OtpPage() {
   const inputRefs = useRef<(HTMLInputElement | null)[]>([]);
@@ -32,10 +32,7 @@ export default function OtpPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white flex flex-col">
-      {/* Top Bar */}
-      <TopBar />
-
+    <AuthLayout className="min-h-screen bg-white flex flex-col">
       {/* Konten OTP */}
       <main className="flex-1 flex flex-col py-[13px] px-[3px]">
         <div className="w-full max-w-[98%] mx-auto flex-1 bg-white rounded-xl border border-zinc-200 shadow-sm py-24 px-6 sm:px-12 flex flex-col items-center justify-center text-center">
@@ -98,6 +95,6 @@ export default function OtpPage() {
 
         </div>
       </main>
-    </div>
+    </AuthLayout>
   );
 }

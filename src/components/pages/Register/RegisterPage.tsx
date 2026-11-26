@@ -1,15 +1,11 @@
-"use client"
+"use client";
 import React from "react";
-import TopBar from "@/components/fragments/TopBar";
-
+import AuthLayout from "@/components/layout/AuthLayout/AuthLayout";
 
 export default function RegisterPage() {
   return (
     // mengatur komponen paling dasar atau utama seperti bg paling belakang
-    <div className="min-h-screen bg-[rgba(242,242,242,1)] flex flex-col">
-      {/* header topBar */}
-      <TopBar />
-
+    <AuthLayout className="min-h-screen bg-[rgba(242,242,242,1)] flex flex-col">
       {/* konten utama halaman register */}
       <main className="flex-1 flex items-center justify-center py-[15px] px-[15px] ">
         {/* kotak pembungkus besar warna putih, tempat naruh berbagai objek atau elemen */}
@@ -144,6 +140,6 @@ export default function RegisterPage() {
 
         </div>
       </main>
-    </div>
+    </AuthLayout>
   );
 }

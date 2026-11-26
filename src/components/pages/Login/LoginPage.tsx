@@ -1,11 +1,9 @@
-import TopBar from "@/components/fragments/TopBar";
+import AuthLayout from "@/components/layout/AuthLayout/AuthLayout";
 import LoginForm from "@/components/fragments/Login/LoginForm";
 
 export default function LoginPage() {
   return (
-    <div className="flex min-h-dvh flex-col bg-[#F2F2F2] text-[#303030] lg:h-dvh lg:overflow-hidden">
-      <TopBar />
-
+    <AuthLayout className="flex min-h-dvh flex-col bg-[#F2F2F2] text-[#303030] lg:h-dvh lg:overflow-hidden">
       <main className="flex flex-1 flex-col p-4 lg:min-h-0 lg:px-[22px] lg:py-[18px]">
         <section className="flex flex-1 flex-col rounded-lg border-2 border-black bg-[#FAFDFD] px-4 py-5 sm:px-7 lg:min-h-0 lg:px-[30px] lg:py-[21px]">
           <div
@@ -18,6 +16,6 @@ export default function LoginPage() {
           </div>
         </section>
       </main>
-    </div>
+    </AuthLayout>
   );
 }

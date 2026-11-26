@@ -1,4 +1,4 @@
-import OtpPage from "@/components/pages/OtpPage";
+import OtpPage from "@/components/pages/Otp/OtpPage";
 
 export default function Page() {
   return <OtpPage />;

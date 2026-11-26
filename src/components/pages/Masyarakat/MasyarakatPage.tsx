@@ -2,11 +2,10 @@
 
 import React, { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import MasyarakatNavbar from "@/components/fragments/Masyarakat/MasyarakatNavbar";
+import MasyarakatLayout from "@/components/layout/MasyarakatLayout/MasyarakatLayout";
 import LayananSection from "@/components/fragments/Masyarakat/LayananSection";
 import StatusSection from "@/components/fragments/Masyarakat/StatusSection";
 import JadwalInfoSection from "@/components/fragments/Masyarakat/JadwalInfoSection";
-import MasyarakatFooter from "@/components/fragments/Masyarakat/MasyarakatFooter";
 
 interface MasyarakatPageProps {
   initialLoggedIn?: boolean;
@@ -37,19 +36,16 @@ export default function MasyarakatPage({
   const [isLoggedIn, setIsLoggedIn] = useState(initialLoggedIn);
 
   return (
-    <div className="min-h-screen bg-white text-zinc-900 flex flex-col">
+    <MasyarakatLayout
+      isLoggedIn={isLoggedIn}
+      userName="I Made Gunawan"
+      onLoginClick={() => setIsLoggedIn(true)}
+      onLogoutClick={() => setIsLoggedIn(false)}
+    >
       {/* Sinkronisasi opsional via ?login=1 atau ?login=0 untuk preview slicing */}
       <Suspense fallback={null}>
         <QueryAuthSync onSync={setIsLoggedIn} />
       </Suspense>
-
-      {/* Navbar */}
-      <MasyarakatNavbar
-        isLoggedIn={isLoggedIn}
-        userName="I Made Gunawan"
-        onLoginClick={() => setIsLoggedIn(true)}
-        onLogoutClick={() => setIsLoggedIn(false)}
-      />
 
       {/* Hero Banner */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#D9534F] via-[#E46B57] to-[#EA8C6B] py-16 sm:py-24 lg:py-28 px-4 text-center text-white">
@@ -73,17 +69,12 @@ export default function MasyarakatPage({
       </section>
 
       {/* Konten utama */}
-      <main className="flex-1 bg-white">
-        <LayananSection />
+      <LayananSection />
 
-        {/* Bagian Status hanya tampil saat user sudah login */}
-        {isLoggedIn && <StatusSection />}
+      {/* Bagian Status hanya tampil saat user sudah login */}
+      {isLoggedIn && <StatusSection />}
 
-        <JadwalInfoSection />
-      </main>
-
-      {/* Footer */}
-      <MasyarakatFooter />
-    </div>
+      <JadwalInfoSection />
+    </MasyarakatLayout>
   );
 }

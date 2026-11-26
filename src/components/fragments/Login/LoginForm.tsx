@@ -1,5 +1,5 @@
 import Link from "next/link";
-import AuthInput from "@/components/ui/AuthInput";
+import AuthInput from "@/components/ui/AuthInput/AuthInput";
 
 export default function LoginForm() {
   return (
