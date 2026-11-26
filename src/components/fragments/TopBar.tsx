@@ -1,6 +1,6 @@
 export default function TopBar() {
   return (
-    <header className="w-full min-h-[90px] sm:min-h-[110px] md:min-h-[120px] bg-[#4696E0] flex items-center justify-between px-4 sm:px-8 md:px-12 py-3 sm:py-4 shadow-md">
+    <header className="w-full min-h-[90px] sm:min-h-[110px] md:min-h-[120px] bg-[#A12A1F] flex items-center justify-between px-4 sm:px-8 md:px-12 py-3 sm:py-4 shadow-md">
       {/* sisi kiri*/}
       <div className="flex items-center gap-3 sm:gap-6">
         {/* lingkaran kiri */}
