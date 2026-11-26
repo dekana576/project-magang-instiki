@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import MasyarakatNavbar from "@/components/layout/Navbar/MasyarakatNavbar";
-import MasyarakatFooter from "@/components/layout/Footer/MasyarakatFooter";
+import MasyarakatNavbar from "@/components/fragments/Navbar/MasyarakatNavbar";
+import MasyarakatFooter from "@/components/fragments/Footer/MasyarakatFooter";
 
 interface MasyarakatLayoutProps {
   children: React.ReactNode;

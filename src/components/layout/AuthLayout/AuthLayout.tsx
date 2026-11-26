@@ -1,5 +1,5 @@
 import React from "react";
-import TopBar from "@/components/layout/TopBar/TopBar";
+import TopBar from "@/components/fragments/TopBar/TopBar";
 
 interface AuthLayoutProps {
   children: React.ReactNode;

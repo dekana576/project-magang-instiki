@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import TopBarOperator from "@/components/layout/TopBarOperator/TopBarOperator";
-import Sidebar from "@/components/layout/Sidebar/Sidebar";
+import TopBarOperator from "@/components/fragments/TopBarOperator/TopBarOperator";
+import Sidebar from "@/components/fragments/Sidebar/Sidebar";
 
 interface DashboardDesaLayoutProps {
   children: React.ReactNode;
