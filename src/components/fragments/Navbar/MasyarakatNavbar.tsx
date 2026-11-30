@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Building2, ChevronDown, LogIn, LogOut, Menu, User, X } from "lucide-react";
+import { Landmark, ChevronDown, LogIn, LogOut, Menu, User, X } from "lucide-react";
 
 interface MasyarakatNavbarProps {
   isLoggedIn: boolean;
@@ -38,7 +38,7 @@ export default function MasyarakatNavbar({
         {/* Logo kiri */}
         <a href="#" className="flex items-center gap-2.5 shrink-0">
           <div className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-md bg-white text-[#8E241C] shadow-xs">
-            <Building2 className="h-5 w-5 sm:h-6 sm:w-6" />
+            <Landmark className="h-5 w-5 sm:h-6 sm:w-6" />
           </div>
           <div className="flex flex-col leading-tight">
             <span className="text-xs sm:text-sm font-bold tracking-wide uppercase">
@@ -75,9 +75,8 @@ export default function MasyarakatNavbar({
                 <User className="h-4 w-4 text-white/90" />
                 <span>{userName}</span>
                 <ChevronDown
-                  className={`h-4 w-4 transition-transform ${
-                    userDropdownOpen ? "rotate-180" : ""
-                  }`}
+                  className={`h-4 w-4 transition-transform ${userDropdownOpen ? "rotate-180" : ""
+                    }`}
                 />
               </button>
 

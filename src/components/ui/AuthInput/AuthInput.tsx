@@ -13,7 +13,7 @@ export default function AuthInput({
 }: AuthInputProps) {
   return (
     <div>
-      <label htmlFor={id} className="mb-[6px] block text-base text-[#303030]">
+      <label htmlFor={id} className="mb-1 block text-sm text-[#303030]">
         {label}
       </label>
       <input
@@ -22,7 +22,7 @@ export default function AuthInput({
         type={type}
         autoComplete={type === "email" ? "email" : "current-password"}
         placeholder={placeholder}
-        className="h-[37px] w-full rounded-[4px] border border-[#989898] bg-transparent px-[14px] text-base text-[#303030] outline-none placeholder:text-[#808080] focus:border-[#4696E0] focus:ring-1 focus:ring-[#4696E0]"
+        className="h-[32px] w-full rounded-[4px] border border-[#989898] bg-transparent px-3 text-sm text-[#303030] outline-none placeholder:text-[#808080] focus:border-[#4696E0] focus:ring-1 focus:ring-[#4696E0]"
       />
     </div>
   );
