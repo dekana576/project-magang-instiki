@@ -5,14 +5,14 @@ import AuthLayout from "@/components/layout/AuthLayout/AuthLayout";
 export default function RegisterPage() {
   return (
     // mengatur komponen paling dasar atau utama seperti bg paling belakang
-    <AuthLayout className="min-h-screen bg-[rgba(242,242,242,1)] flex flex-col">
+    <AuthLayout className="min-h-dvh lg:h-dvh lg:overflow-hidden bg-[rgba(242,242,242,1)] flex flex-col">
       {/* konten utama halaman register */}
-      <main className="flex-1 flex items-center justify-center py-[15px] px-[15px] ">
+      <main className="flex-1 flex items-stretch justify-center p-3 lg:px-[15px] lg:py-[12px] lg:min-h-0">
         {/* kotak pembungkus besar warna putih, tempat naruh berbagai objek atau elemen */}
-        <div className="bg-white border border-[rgba(112,112,112,1)] rounded-lg w-full p-6 sm:p-8 md:p-10 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center shadow-sm">
+        <div className="flex-1 bg-white border border-[rgba(112,112,112,1)] rounded-lg w-full p-5 sm:p-6 lg:px-8 lg:py-5 grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-center shadow-sm">
 
           {/* Kotak biru muda yang bakal diisi oleh gambar */}
-          <div className="bg-[#D9E6F6] rounded-xl p-8 sm:p-12 flex flex-col items-center justify-center text-center h-full min-h-[350px] lg:min-h-[450px]">
+          <div className="bg-[#D9E6F6] rounded-xl p-6 sm:p-8 flex flex-col items-center justify-center text-center h-full min-h-[220px] lg:min-h-0">
             {/* ini h3 nya nanti bakal dihapus pas pakai img */}
             <h3 className="text-gray-800 font-semibold text-lg sm:text-xl md:text-2xl leading-relaxed max-w-sm">
               Dinas Kependudukan dan Pencatatan <br />
@@ -23,10 +23,10 @@ export default function RegisterPage() {
 
           {/* form input register yang ada di kanan */}
           <div className="flex flex-col justify-center">
-            <form className="space-y-4" onSubmit={(event) => event.preventDefault()}>
+            <form className="space-y-1.5" onSubmit={(event) => event.preventDefault()}>
               {/* NIK */}
               <div>
-                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-1">
+                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-0.5">
                   NIK
                 </label>
                 <input
@@ -38,7 +38,7 @@ export default function RegisterPage() {
 
               {/* nama lengkap */}
               <div>
-                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-1">
+                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-0.5">
                   Nama Lengkap
                 </label>
                 <input
@@ -50,7 +50,7 @@ export default function RegisterPage() {
 
               {/* nomor KK */}
               <div>
-                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-1">
+                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-0.5">
                   Nomor KK
                 </label>
                 <input
@@ -62,7 +62,7 @@ export default function RegisterPage() {
 
               {/* nomor HP/ Whatsapp */}
               <div>
-                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-1">
+                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-0.5">
                   Nomor HP/ Whatsapp
                 </label>
                 <input
@@ -74,7 +74,7 @@ export default function RegisterPage() {
 
               {/* email */}
               <div>
-                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-1">
+                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-0.5">
                   Email
                 </label>
                 <input
@@ -86,7 +86,7 @@ export default function RegisterPage() {
 
               {/* nama pengguna */}
               <div>
-                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-1">
+                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-0.5">
                   Nama Pengguna
                 </label>
                 <input
@@ -98,7 +98,7 @@ export default function RegisterPage() {
 
               {/* kata sandi */}
               <div>
-                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-1">
+                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-0.5">
                   Kata sandi
                 </label>
                 <input
@@ -110,7 +110,7 @@ export default function RegisterPage() {
 
               {/* konfirmasi kata sandi */}
               <div>
-                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-1">
+                <label className="block text-xs sm:text-sm font-medium text-gray-700 mb-0.5">
                   Konfirmasi Kata sandi
                 </label>
                 <input
