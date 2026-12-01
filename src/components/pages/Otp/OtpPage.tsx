@@ -32,7 +32,7 @@ export default function OtpPage() {
   };
 
   return (
-    <AuthLayout className="min-h-screen bg-white flex flex-col">
+    <AuthLayout className="min-h-screen bg-[#F2F2F2] flex flex-col">
       {/* Konten OTP */}
       <main className="flex-1 flex flex-col py-[13px] px-[3px]">
         <div className="w-full max-w-[98%] mx-auto flex-1 bg-white rounded-xl border border-zinc-200 shadow-sm py-24 px-6 sm:px-12 flex flex-col items-center justify-center text-center">

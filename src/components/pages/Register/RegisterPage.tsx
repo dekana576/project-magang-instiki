@@ -155,11 +155,11 @@ export default function RegisterPage() {
 
   return (
     // mengatur komponen paling dasar atau utama seperti bg paling belakang
-    <AuthLayout className="min-h-dvh lg:h-dvh lg:overflow-hidden bg-[rgba(242,242,242,1)] text-gray-900 flex flex-col">
+    <AuthLayout className="min-h-dvh lg:h-dvh lg:overflow-hidden bg-[#F2F2F2] text-gray-900 flex flex-col">
       {/* konten utama halaman register */}
       <main className="flex-1 flex items-stretch justify-center p-3 sm:p-4 lg:px-5 lg:py-3 min-h-0">
         {/* kotak pembungkus besar warna putih, tempat naruh berbagai objek atau elemen */}
-        <div className="flex-1 min-h-0 bg-white border border-[rgba(112,112,112,1)] rounded-xl w-full p-5 sm:p-8 lg:px-12 lg:py-7 grid grid-cols-1 lg:grid-cols-2 lg:grid-rows-[minmax(0,1fr)] gap-6 lg:gap-12 items-stretch shadow-sm">
+        <div className="flex-1 min-h-0 bg-white border border-zinc-300 shadow-sm rounded-xl w-full p-5 sm:p-8 lg:px-12 lg:py-7 grid grid-cols-1 lg:grid-cols-2 lg:grid-rows-[minmax(0,1fr)] gap-6 lg:gap-12 items-stretch">
           {/* Kotak biru muda yang bakal diisi oleh gambar */}
           <div className="bg-[#D9E6F6] rounded-xl p-6 sm:p-8 flex flex-col items-center justify-center text-center h-full min-h-[220px] lg:min-h-0">
             {/* ini h3 nya nanti bakal dihapus pas pakai img */}
@@ -203,13 +203,11 @@ export default function RegisterPage() {
                         }
                         placeholder={field.placeholder}
                         aria-invalid={Boolean(error)}
-                        className={`w-full h-[30px] [@media(min-height:760px)]:h-[34px] [@media(min-height:860px)]:h-[38px] py-1 pl-3 bg-white text-xs sm:text-[13px] text-gray-900 placeholder:text-gray-400 border rounded-md focus:outline-none focus:ring-1 ${
-                          isPasswordField ? "pr-9" : "pr-3"
-                        } ${
-                          error
+                        className={`w-full h-[30px] [@media(min-height:760px)]:h-[34px] [@media(min-height:860px)]:h-[38px] py-1 pl-3 bg-white text-xs sm:text-[13px] text-gray-900 placeholder:text-gray-400 border rounded-md focus:outline-none focus:ring-1 ${isPasswordField ? "pr-9" : "pr-3"
+                          } ${error
                             ? "border-red-500 focus:ring-red-500"
                             : "border-gray-300 focus:ring-[#4696E0]"
-                        }`}
+                          }`}
                       />
                       {isPasswordField && (
                         <button
